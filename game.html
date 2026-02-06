@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Random Movie Picker</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff;
+      text-align: center;
+      padding: 30px;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+
+    .buttons button {
+      padding: 12px 20px;
+      margin: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      border-radius: 8px;
+      border: none;
+      background: #000;
+      color: #fff;
+    }
+
+    .movie {
+      margin-top: 30px;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎬 Pick a Random Movie</h1>
+  <p>Choose a language & get something fun 😄</p>
+
+  <div class="buttons">
+    <button onclick="pickMovie('telugu')">Telugu</button>
+    <button onclick="pickMovie('kannada')">Kannada</button>
+    <button onclick="pickMovie('hindi')">Hindi</button>
+    <button onclick="pickMovie('english')">English</button>
+  </div>
+
+  <div class="movie" id="movieResult"></div>
+
+  <script>
+    const movies = {
+    telugu: [
+      "Baahubali",
+      "Baahubali 2",
+      "RRR",
+      "Magadheera",
+      "Pokiri",
+      "Gabbar Singh",
+      "Athadu",
+      "Khaleja",
+      "Race Gurram",
+      "Julayi",
+      "Ala Vaikunta Puramulo",
+      "Kick",
+      "Dookudu",
+      "Businessman",
+      "Eega",
+      "Jalsa",
+      "Adhurs",
+      "Ready",
+      "Nuvvu Naaku Nachav",
+      "Venky",
+      "Dubai Seenu",
+      "Aarya",
+      "Temper",
+      "Ismart Shankar",
+      "Rangasthalam",
+      "Pushpa",
+      "DJ Tillu",
+      "F2",
+      "Mathu Vadalara",
+      "Agent Sai Srinivasa Athreya"
+    ],
+
+    kannada: [
+      "KGF Chapter 1",
+      "KGF Chapter 2",
+      "Kantara",
+      "Ugramm",
+      "Lucia",
+      "RangiTaranga",
+      "Tagaru",
+      "Avane Srimannarayana",
+      "Bell Bottom",
+      "Gaalipata",
+      "Mungaru Male",
+      "Rajakumara",
+      "Kirik Party",
+      "777 Charlie",
+      "Humble Politician Nograj",
+      "French Biryani",
+      "Love Mocktail",
+      "Operation Alamelamma",
+      "Birbal",
+      "Dia"
+    ],
+
+    hindi: [
+      "3 Idiots",
+      "Hera Pheri",
+      "Phir Hera Pheri",
+      "Munna Bhai MBBS",
+      "Welcome",
+      "Bhool Bhulaiyaa",
+      "Andhadhun",
+      "Stree",
+      "Golmaal",
+      "Housefull",
+      "PK",
+      "Dangal",
+      "Om Shanti Om",
+      "Zindagi Na Milegi Dobara",
+      "Dil Chahta Hai",
+      "Gangs of Wasseypur",
+      "Drishyam",
+      "War",
+      "Dhoom",
+      "Don",
+      "Kabir Singh",
+      "Jab We Met"
+    ],
+
+    english: [
+      "Inception",
+      "Interstellar",
+      "The Dark Knight",
+      "Avengers Endgame",
+      "Iron Man",
+      "Spider-Man No Way Home",
+      "Deadpool",
+      "John Wick",
+      "The Matrix",
+      "Fight Club",
+      "The Hangover",
+      "Joker",
+      "Shutter Island",
+      "Gladiator",
+      "The Prestige",
+      "Mad Max Fury Road",
+      "Pulp Fiction",
+      "Forrest Gump",
+      "Bullet Train",
+      "Everything Everywhere All At Once"
+    ]
+  };
+
+    function pickMovie(lang) {
+      const list = movies[lang];
+      const randomIndex = Math.floor(Math.random() * list.length);
+      document.getElementById("movieResult").innerText = list[randomIndex];
+    }
+  </script>
+
+</body>
+</html>
